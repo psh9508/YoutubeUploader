@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "configurations": [
+    {
+      "name": "UV Run Main.py",
+      "type": "pwa-node",
+      "request": "launch",
+      "command": "uv",
+      "args": ["run", "main.py"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
